@@ -1,3 +1,14 @@
+# Compiled files
+*.class
+*.exe
+*.dll
+
+# Logs
 *.log
-node_modules/
+
+# OS / platform files
 .DS_Store
+Thumbs.db
+
+# Third-party modules
+node_modules/
